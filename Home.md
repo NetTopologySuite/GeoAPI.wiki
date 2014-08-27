@@ -1,6 +1,6 @@
-# Welcome to the GeoAPI wiki!
+Welcome to the GeoAPI wiki!
 
-## Projects currently using GeoAPI.NET
+### Projects currently using GeoAPI.NET
 
 * [NetTopologySuite](https://github.com/NetTopologySuite/NetTopologySuite)
 * [SharpMap](http://www.codeplex.com/SharpMap)
