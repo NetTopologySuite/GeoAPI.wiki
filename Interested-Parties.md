@@ -15,7 +15,7 @@ Interests:
 - Straightforward API usage patterns that can be easily recognized
 - APIs that correspond to common spatial queries available in RDBMS solutions, especially Microsoft SQL Server
 
-## GeoAPI Developers
+## .NET GeoAPI Developers
 Represented by:
 - [@FObermaier](https://github.com/FObermaier)
 
@@ -23,7 +23,7 @@ Interests:
 - Clean API
 - Low cost to maintain
 
-## Libraries that implement GeoAPI
+## Libraries that implement .NET GeoAPI
 Represented by:
 - [@FObermaier](https://github.com/FObermaier) (NetTopologySuite)
 
@@ -32,7 +32,7 @@ Interests:
 - Semantic versioning
 - Straightforward to implement (not necessarily "easy")
 
-## Libraries that depend on GeoAPI
+## Libraries that depend on .NET GeoAPI
 Represented by:
 - [@xivk](https://github.com/xivk) (OsmSharp + Itinero)
 
@@ -41,7 +41,7 @@ Interests:
 - Semantic versioning
 - Large catalog of APIs "in-the-box" (i.e., few reasons to force a dependency on a particular implementation)
 
-## Solutions that directly use specific implementations of GeoAPI
+## Solutions that directly use specific implementations of .NET GeoAPI
 Represented by:
 - [@roji](https://github.com/roji) (npgsql)
 - [@airbreather](https://github.com/airbreather) (some proprietary software whose name I haven't disclosed yet)
