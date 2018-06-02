@@ -13,7 +13,7 @@ Represented by:
 
 Interests:
 - Straightforward API usage patterns that can be easily recognized
-- APIs that correspond to common spatial queries available in RDBMS solutions, especially Microsoft SQL Server
+- APIs that correspond to commonly used spatial queries and aggregates available in RDBMS solutions, especially Microsoft SQL Server
 
 ## .NET GeoAPI Developers
 Represented by:
