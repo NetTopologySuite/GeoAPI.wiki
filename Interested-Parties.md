@@ -41,7 +41,7 @@ Interests:
 - Semantic versioning
 - Large catalog of APIs "in-the-box" (i.e., few reasons to force a dependency on a particular implementation)
 
-## Solutions that directly use specific implementations of .NET GeoAPI
+## Solutions that use specific implementations of .NET GeoAPI
 Represented by:
 - [@roji](https://github.com/roji) (npgsql)
 - [@airbreather](https://github.com/airbreather) (some proprietary software whose name I haven't disclosed yet)
