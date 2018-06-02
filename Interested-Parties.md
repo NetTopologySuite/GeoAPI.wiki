@@ -31,7 +31,7 @@ Interests:
 - Stable API
 - Semantic versioning
 - Straightforward to implement (not necessarily "easy")
-- (NetTopologySuite specific) No requirements that break from JTS compatibility
+- (NetTopologySuite specific) Very strict compatibility with JTS
 
 ## Libraries that depend on .NET GeoAPI
 Represented by:
