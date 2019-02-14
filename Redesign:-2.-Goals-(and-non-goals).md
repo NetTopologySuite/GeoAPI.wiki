@@ -1,5 +1,5 @@
 # Goals
-As of version 2.0+, GeoAPI.NET should:
+As of the first redesigned version, GeoAPI.NET should:
 - Target one, and only one, version of .NET Standard.
     - Ideally (in [@airbreather](https://github.com/airbreather)'s opinion), this should be .NET Standard 1.0.
 - Support **most** of the same functionality present in version 1.x of GeoAPI.NET (though some things may continue to move around).
@@ -28,9 +28,9 @@ As of version 2.0+, GeoAPI.NET should:
 - Address significant known issues that the Entity Framework Core team identifies as blockers.
 
 # Non-Goals
-While it's obviously impossible to list every single thing that's **not** a goal of the 2.0 effort, it still seems useful to list out some items that may be desirable, but are explicitly rejected:
-- 2.0 does not need to be compatible with GeoAPI 1.x, in any of these ways:
+While it's obviously impossible to list every single thing that's **not** a goal of the redesign effort, it still seems useful to list out some items that may be desirable, but are explicitly rejected:
+- Redesign does not need to be compatible with GeoAPI 1.x, in any of these ways:
     - Source
     - Binary
     - Serialization
-- 2.0 does not need to support any .NET platforms other than those that implement .NET Standard 1.0.
+- Redesign does not need to support any .NET platforms other than those that implement .NET Standard 1.0.
